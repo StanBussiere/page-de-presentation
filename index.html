@@ -129,6 +129,8 @@ svg .pop{transform-box:fill-box;transform-origin:center}
 .comp .tiles{grid-template-columns:repeat(auto-fit,minmax(17em,1fr))}
 .ih{font-size:clamp(28px,3.2vw,40px);letter-spacing:-.04em;line-height:1.05;margin:0 0 18px}
 .ih{text-wrap:balance}
+.dlwrap{margin:0 0 18px!important}
+.btn.dl{display:inline-flex;align-items:center;text-decoration:none}
 footer{border-top:1px solid var(--rule)}
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:20px 40px;font-size:15px;color:var(--muted)}
 footer h2{font-size:22px;color:var(--ink);margin-bottom:8px}
@@ -272,6 +274,7 @@ dl.facts dd{margin:0;font-weight:500}
 <dialog id="dlg-cv" aria-labelledby="t-cv">
 <div class="dh"><h2 id="t-cv">Mon CV</h2><button class="x" type="button" aria-label="Fermer">×</button></div>
 <div class="db">
+<p class="dlwrap"><a class="btn main dl" href="CV_Stanislas_Bussiere.pdf" download="CV_Stanislas_Bussiere.pdf">Télécharger mon CV (PDF)</a></p>
 <p class="cvlead">Des expériences complémentaires, une ambition viticole.</p>
 <p>Découvrez ce que mon parcours peut apporter concrètement à votre activité.</p>
 
