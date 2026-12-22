@@ -127,6 +127,8 @@ svg .pop{transform-box:fill-box;transform-origin:center}
 .comp{margin-top:clamp(32px,5vw,64px);padding-top:clamp(24px,3vw,40px);border-top:1px solid var(--rule)}
 .comp .ch{font-size:clamp(26px,3vw,36px);letter-spacing:-.04em;margin:0 0 18px}
 .comp .tiles{grid-template-columns:repeat(auto-fit,minmax(17em,1fr))}
+.ih{font-size:clamp(28px,3.2vw,40px);letter-spacing:-.04em;line-height:1.05;margin:0 0 18px}
+.ih{text-wrap:balance}
 footer{border-top:1px solid var(--rule)}
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:20px 40px;font-size:15px;color:var(--muted)}
 footer h2{font-size:22px;color:var(--ink);margin-bottom:8px}
@@ -208,6 +210,7 @@ dl.facts dd{margin:0;font-weight:500}
 </div>
 <div class="grid">
 <div class="intro">
+<h2 class="ih">Un parcours pluriel, une ambition viticole.</h2>
 <p>Mon parcours m’a progressivement conduit vers l’univers du vin, un domaine qui m’attire autant pour sa richesse que pour la diversité de ses terroirs et de ses savoir-faire. De mes premières découvertes du monde viticole à Reims, notamment à travers les vendanges, jusqu’à mes expériences professionnelles dans la restauration et la commercialisation des vins, j’ai développé une véritable sensibilité pour ce secteur.</p>
 <p>Mes différentes expériences m’ont permis d’approfondir mes connaissances des vins français, de leurs appellations et de leurs spécificités, tout en développant mon goût pour le contact humain et le conseil.</p>
 <p>Aujourd’hui, je souhaite poursuivre mon parcours professionnel dans cette voie, idéalement en tant que caviste, mais reste également ouvert à d’autres opportunités dans le secteur viticole. Je souhaite mettre à profit mes connaissances, ma curiosité et mon enthousiasme pour faire découvrir les vins, accompagner les amateurs dans leurs choix et contribuer à valoriser le travail des vignerons et la richesse des terroirs.</p>
@@ -314,7 +317,7 @@ dl.facts dd{margin:0;font-weight:500}
 </li>
 <li class="xp">
 <p class="xd">Mai – déc. 2014</p>
-<div><h4>Assistant chef des ventes</h4><p class="xs">Magimix, Paris</p><p class="figs"><span class="fig1"><b>+20 %</b> de ventes en volume</span><span class="fig1"><b>+30 %</b> par rapport à N-1</span></p></div>
+<div><h4>Assistant chef des ventes</h4><p class="xs">Magimix, Paris</p></div>
 <p class="xe">Démonstrations commerciales en salons, responsabilité du corner BHV, développement des ventes.</p>
 <div class="xa"><p class="xa1">Représenter votre domaine, convaincre et vendre.</p>
 <details><summary>En savoir plus</summary><p>Un savoir-faire commercial éprouvé : capter l’attention, présenter un produit, transmettre sa valeur, convaincre et conclure une vente. Des compétences transposables aux salons, aux dégustations et à la représentation de votre domaine.</p><ul class="tags"><li>Performance commerciale</li><li>Salons professionnels</li><li>Argumentaire de vente</li><li>Représentation</li></ul></details></div>
@@ -357,7 +360,7 @@ dl.facts dd{margin:0;font-weight:500}
 <dialog id="dlg-dom" aria-labelledby="t-dom">
 <div class="dh"><h2 id="t-dom">Domaines visités</h2><button class="x" type="button" aria-label="Fermer">×</button></div>
 <div class="db">
-<p>Seize domaines, de l’Alsace à la Corse, et trois salons de vignerons. Cliquez sur un nom ou sur un point de la carte.</p>
+<p>Vingt domaines, de l’Alsace au Pays basque et à la Corse, et trois salons de vignerons. Cliquez sur un nom ou sur un point de la carte.</p>
 <div class="doms">
 <div class="fig" id="domMap" role="group" aria-label="Carte des domaines visités"></div>
 <div>
@@ -375,13 +378,6 @@ dl.facts dd{margin:0;font-weight:500}
 
 <script>
 {
-const XP=[
-["Avr. – août 2026","Co-responsable de la Guinguette de la Huchette","Guinguette du Vignoble, Domaine Jérémie Huchet","Conseil sur les vins du domaine, animations, organisation d’événements, gestion des stocks"],
-["2020 – 2025","Développeur web full-stack","Nantes","Gestion de projets, relation client, organisation et méthode"],
-["Août 2018 – juil. 2019","Barman, chargé de cave","Le Mesnil, Paris","Gestion de la cave et des approvisionnements, conseil sur les vins, bières et boissons, service au bar"],
-["Avr. – août 2018","Manager opérationnel","Edgar Suites, Paris","Gestion de 30 appartements, management d’une équipe de 5 personnes, service client"],
-["Mai – sept. 2016","Assistant opérations","Touax Global Container Solutions, Miami","Suivi centralisé des stocks, coordination, gestion des flux et des délais"],
-["Mai – déc. 2014","Assistant chef des ventes","Magimix, Paris","Démonstrations en salons, responsable du corner BHV : +20 % de ventes en volume, +30 % par rapport à N-1"]];
 const FO=[
 ["Janv. – févr. 2027","Formation et examens WSET Vins, niveaux 1 et 2 (à venir)","Nantes"],
 ["Juil. – sept. 2019","Bootcamp développement web","Le Wagon, Londres"],
@@ -395,6 +391,8 @@ document.getElementById("fo").innerHTML=FO.map(r=>`<tr><td class="d" data-l="Dat
 const DOM=[
 ["Domaine de la Chauvinière","Château-Thébaud, Loire-Atlantique","Vignoble nantais",47.12,-1.42,0],
 ["Domaine Alauda","Muscadet","Vignoble nantais",47.17,-1.25,-14],
+["Domaine Drouard","Château-Thébaud, Loire-Atlantique","Vignoble nantais",47.12,-1.42,12],
+["Domaine des Cognettes","Clisson, Loire-Atlantique","Vignoble nantais",47.09,-1.28,0],
 ["Château de Coulaine","Chinon, Indre-et-Loire","Touraine",47.19,0.19,0],
 ["Domaine des Tuileries","Venteuil, vallée de la Marne","Champagne",49.08,3.85,6],
 ["Mathilde Savoye","La Neuville-aux-Larris, vallée de la Marne","Champagne",49.15,3.82,-6],
@@ -408,7 +406,9 @@ const DOM=[
 ["Domaine de Suriane","Saint-Chamas, Bouches-du-Rhône","Provence",43.55,5.03,0],
 ["Les Vignes Oubliées","Saint-Jean-de-la-Blaquière, Terrasses du Larzac","Languedoc",43.71,3.43,0],
 ["Clos Marfisi","Patrimonio, Haute-Corse","Corse",42.7,9.36,0],
-["Château Figeac","Saint-Émilion, Gironde","Bordeaux",44.9,-0.19,0]];
+["Domaine de Granajolo","Porto-Vecchio, Corse-du-Sud","Corse",41.63,9.29,0],
+["Château Figeac","Saint-Émilion, Gironde","Bordeaux",44.9,-0.19,0],
+["Egiategia","Socoa, Pyrénées-Atlantiques","Pays basque",43.395,-1.68,0]];
 
 const FR=[[2.55,51.08],[1.85,50.95],[1.6,50.72],[1.55,50.2],[1.08,49.93],[0.37,49.76],[0.1,49.49],[0.23,49.42],[-0.3,49.3],[-1.1,49.38],[-1.26,49.67],[-1.62,49.65],[-1.94,49.72],[-1.85,49.4],[-1.6,48.84],[-1.5,48.64],[-2.0,48.65],[-2.75,48.52],[-3.0,48.8],[-3.45,48.82],[-4.0,48.72],[-4.55,48.62],[-4.78,48.36],[-4.5,48.38],[-4.55,48.2],[-4.35,48.1],[-4.73,48.04],[-4.55,48.0],[-4.37,47.8],[-3.9,47.87],[-3.37,47.72],[-3.12,47.5],[-2.8,47.55],[-2.5,47.45],[-2.55,47.29],[-2.2,47.27],[-2.1,47.1],[-2.25,46.95],[-1.95,46.7],[-1.78,46.5],[-1.25,46.27],[-1.15,46.15],[-1.05,45.95],[-1.05,45.62],[-1.07,45.57],[-1.17,45.2],[-1.25,44.65],[-1.27,44.2],[-1.4,43.8],[-1.56,43.48],[-1.78,43.36],[-1.4,43.25],[-0.7,42.95],[0.0,42.7],[0.7,42.85],[1.4,42.6],[2.0,42.45],[2.6,42.45],[3.17,42.44],[3.03,42.9],[3.15,43.15],[3.47,43.28],[3.7,43.4],[4.0,43.55],[4.4,43.45],[4.85,43.35],[5.35,43.3],[5.55,43.2],[5.95,43.1],[6.15,43.05],[6.65,43.25],[6.75,43.4],[7.0,43.55],[7.27,43.7],[7.5,43.78],[7.6,44.15],[6.9,44.4],[7.0,44.85],[6.65,45.1],[7.1,45.5],[6.8,45.85],[6.95,46.05],[6.8,46.4],[6.2,46.38],[5.95,46.15],[6.1,46.6],[6.45,46.95],[6.95,47.25],[7.0,47.45],[7.58,47.58],[7.55,47.95],[7.6,48.3],[7.8,48.6],[8.2,48.97],[7.5,49.15],[6.75,49.15],[6.55,49.4],[6.35,49.47],[5.9,49.5],[5.45,49.5],[4.85,49.8],[4.85,50.15],[4.2,49.98],[4.15,50.3],[3.7,50.35],[3.25,50.75],[2.9,50.7]];
 const CO=[[9.4,43.0],[9.47,42.75],[9.53,42.55],[9.4,42.0],[9.28,41.5],[9.15,41.37],[8.8,41.55],[8.6,41.9],[8.6,42.2],[8.75,42.55],[9.3,42.68],[9.33,42.95]];
@@ -427,7 +427,8 @@ const REG=[
 {n:"Provence",c:"#e3b77a",l:[43.4,6.25],p:[[[4.85,43.75],[5.4,43.7],[6.3,43.6],[6.8,43.5],[6.6,43.2],[6.0,43.15],[5.6,43.2],[5.2,43.4],[4.9,43.55]]]},
 {n:"Languedoc",c:"#c4463f",l:[44.0,2.85],p:[[[2.3,43.35],[3.0,43.5],[3.5,43.75],[3.9,43.8],[4.3,43.75],[4.35,43.6],[3.9,43.5],[3.4,43.3],[3.0,43.1],[2.8,42.95],[2.4,42.95],[2.2,43.1]]]},
 {n:"Roussillon",c:"#c4463f",p:[[[2.4,42.9],[3.0,42.9],[3.1,42.7],[3.15,42.5],[2.85,42.5],[2.5,42.6]]]},
-{n:"Corse",c:"#a8344f",l:[42.3,8.45],p:[[[9.25,42.75],[9.45,42.9],[9.5,42.6],[9.4,42.6]],[[8.7,42.0],[8.95,42.0],[9.0,41.6],[8.8,41.55],[8.7,41.75]],[[9.4,42.4],[9.55,42.4],[9.45,41.9],[9.35,42.0]]]}];
+{n:"Pays basque",c:"#c96a4f",p:[[[-1.7,43.4],[-1.5,43.44],[-1.25,43.32],[-1.22,43.17],[-1.45,43.2],[-1.65,43.3]]]},
+{n:"Corse",c:"#a8344f",l:[42.3,8.45],p:[[[9.25,42.75],[9.45,42.9],[9.5,42.6],[9.4,42.6]],[[8.7,42.0],[8.95,42.0],[9.0,41.6],[8.8,41.55],[8.7,41.75]],[[9.4,42.4],[9.55,42.4],[9.45,41.9],[9.38,41.6],[9.24,41.6],[9.3,41.9],[9.35,42.0]]]}];
 
 const K=95,C=Math.cos(46.5*Math.PI/180);
 const P=(lat,lon)=>[(lon+5.2)*C*K,(51.4-lat)*K];
